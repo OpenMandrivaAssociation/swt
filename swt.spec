@@ -10,6 +10,7 @@ Source0:	swt-%{version}.tar.xz
 BuildRequires:	clang
 BuildRequires:	java-current-devel
 BuildRequires:	javapackages-filesystem
+BuildRequires:	make
 BuildRequires:	pkgconfig(Qt6Widgets)
 Requires:	java-current
 Requires:	javapackages-filesystem
