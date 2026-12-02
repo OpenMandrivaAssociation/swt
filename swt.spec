@@ -1,6 +1,6 @@
 Name:		swt
 Version:	1.0
-Release:	1
+Release:	2
 Summary:	SWT widget toolkit on Qt 6
 Group:		Development/Java
 License:	EPL-2.0
