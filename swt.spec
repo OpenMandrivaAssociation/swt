@@ -1,6 +1,6 @@
 Name:		swt
 Version:	1.0
-Release:	2
+Release:	3
 Summary:	SWT widget toolkit on Qt 6
 Group:		Development/Java
 License:	EPL-2.0
@@ -12,6 +12,8 @@ BuildRequires:	java-current-devel
 BuildRequires:	javapackages-filesystem
 BuildRequires:	make
 BuildRequires:	pkgconfig(Qt6Widgets)
+BuildRequires:	pkgconfig(Qt6Svg)
+BuildRequires:	pkgconfig(Qt6WebEngineWidgets)
 Requires:	java-current
 Requires:	javapackages-filesystem
 
@@ -19,6 +21,7 @@ Requires:	javapackages-filesystem
 SWT controls drawn by Qt 6 widgets. SWT.getPlatform() returns "qt".
 The native library shares one QApplication with the OpenJDK Qt look
 and feel, whichever side creates it first. GTK is not used.
+The Browser widget is a Qt WebEngine view.
 
 %prep
 %setup -q
