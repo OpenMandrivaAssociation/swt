@@ -7,7 +7,6 @@ License:	EPL-2.0
 URL:		https://www.eclipse.org/swt/
 Source0:	swt-%{version}.tar.xz
 
-BuildRequires:	clang
 BuildRequires:	java-current-devel
 BuildRequires:	javapackages-filesystem
 BuildRequires:	make
